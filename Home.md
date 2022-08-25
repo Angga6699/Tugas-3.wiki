@@ -23,3 +23,22 @@
 ![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_16_26_34.png)
 
 ![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_16_26_41.png)
+
+# Jalankan aplikasi menggunakan PM2 agar aplikasi dapat dijalankan secara daemon
+
+### Install Dulu pm2 Dengan Menggunakan Perintah Dibawah ini
+
+![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_20_34_18.png)
+
+### Menjalankan Node.js
+
+![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_20_35_12.png)
+
+![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_20_35_59.png)
+
+### Menjalankan Python
+
+![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_20_33_08.png)
+
+![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_20_35_59.png)
+
