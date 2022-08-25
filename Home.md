@@ -44,6 +44,8 @@
 
 # Gunakan localtunnel untuk membuat semua aplikasi dapat berjalan secara publik
 
+# Semua aplikasi tersebut dapat di akses melalui web browser
+
 ## Node.js
 
 ![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_21_38_23.png)
@@ -57,6 +59,8 @@
 ![](https://github.com/Angga6699/Tugas-3/blob/main/Screenshot%20(75).png)
 
 ## Python
+
+# Semua aplikasi tersebut dapat di akses melalui web browser
 
 ![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_20_41_24.png)
 
