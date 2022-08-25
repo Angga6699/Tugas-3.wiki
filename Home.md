@@ -60,3 +60,8 @@
 
 ![](https://github.com/Angga6699/Tugas-3/blob/main/VirtualBox_Klon%20Angga_24_08_2022_20_41_24.png)
 
+![](https://github.com/Angga6699/Tugas-3/blob/main/Screenshot%20(62).png)
+
+![](https://github.com/Angga6699/Tugas-3/blob/main/Screenshot%20(64).png)
+
+![](https://github.com/Angga6699/Tugas-3/blob/main/Screenshot%20(66).png)
